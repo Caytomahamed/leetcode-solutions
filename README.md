@@ -30,6 +30,7 @@ LeetCode solutions, each with a note on the pattern and what tripped me up.
 | [205](frequency-counter/205-isomorphic-strings.js) | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash map (two-way mapping) | O(n) | O(1) | alone | 2026-11-29 | 2026-12-01 | Two maps check both directions: each letter in s maps to one letter in t, and no letter in t is used by two different letters in s |
 | [136](frequency-counter/136-single-number.js) | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Hash map, then bit XOR | O(n) | O(n) with Map, O(1) with XOR | alone (Map) and with help (XOR) | 2026-11-29 | 2026-12-01| Map: count, return the number with count 1. XOR: equal numbers cancel to 0, so only the single number is left |
 | [290](frequency-counter/290-word-pattern.js) | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash map (two-way mapping) | O(n + m) | O(n) | FILL | 2026-11-29 | 2026-12-01 | Same idea as 205, but split the sentence into words first. One map holds letter to word, the other holds word to letter. Two maps catch "abba" with "dog dog dog dog" |
+| [125](two-pointers/125-valid-palindrome.js) | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | O(n) | O(1) | FILL | 2026-12-01 | | One pointer at each end moving inward. Skip anything that is not a letter or digit (checked with `charCodeAt` ranges), compare in lowercase, stop when the pointers meet |
 
 ## Planned folders
 
