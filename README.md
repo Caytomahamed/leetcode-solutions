@@ -27,7 +27,9 @@ LeetCode solutions, each with a note on the pattern and what tripped me up.
 | [169](frequency-counter/169-majority-element.js) | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Hash map (frequency counter) | O(n) | O(n) | alone (Googled Map values) | 2026-11-24 | | Count each number and return as soon as a count is greater than n/2 |
 | [409](frequency-counter/409-longest-palindrome.js) | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | Hash map (frequency counter) | O(n) | O(1) | with help (Googled the pairs formula) | 2026-11-25 | | Take the pairs of each count with `Math.floor(count / 2) * 2`; add 1 if any letter has a leftover |
 | [49](frequency-counter/49-group-anagrams.js) | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map + sorted key | O(n × k log k) | O(n × k) | with help (Googled the sorted-key idea) | 2026-11-25 | | Sort each word to make a key. Same key means same group |
-
+| [205](frequency-counter/205-isomorphic-strings.js) | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash map (two-way mapping) | O(n) | O(1) | alone | 2026-11-29 | 2026-12-01 | Two maps check both directions: each letter in s maps to one letter in t, and no letter in t is used by two different letters in s |
+| [136](frequency-counter/136-single-number.js) | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Hash map, then bit XOR | O(n) | O(n) with Map, O(1) with XOR | alone (Map) and with help (XOR) | 2026-11-29 | 2026-12-01| Map: count, return the number with count 1. XOR: equal numbers cancel to 0, so only the single number is left |
+| [290](frequency-counter/290-word-pattern.js) | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash map (two-way mapping) | O(n + m) | O(n) | FILL | 2026-11-29 | 2026-12-01 | Same idea as 205, but split the sentence into words first. One map holds letter to word, the other holds word to letter. Two maps catch "abba" with "dog dog dog dog" |
 
 ## Planned folders
 
